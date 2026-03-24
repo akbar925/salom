@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sevimlilar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <h1>Movie Page</h1>
+            <button class="sevimliBtn">Sevimlilar</button>
+        </div>
+    </header>
+    <div id="grid" class="grid">
+
+    </div>
+    <template id="template">
+        <div class="card">
+            <div class="img-con">
+                <img class="photo" src="" alt="">
+            </div>
+            <h3 class="nomi">Nomi</h3>
+            <div class="malumot">
+                <p class="yil">Kino yili</p>
+                <span class="reyting">Reyting</span>
+            </div>
+            <h6 class="janr">Janri</h6>
+            <button class="qushish">Sevimlilarga qo'shish</button>
+        </div>
+    </template>
+    <div class="modal-con">
+        <div class="modal">
+            <h1 class="modal-title">Bu yerda sevimlilar bor</h1>
+            <button class="exit">+</button>
+            <div class="modal-grid"></div>
+            <template id="sevimliTemp">
+                <div class="card">
+                    <div class="img-con">
+                        <img class="photo" src="" alt="">
+                    </div>
+                    <h3 class="nomi">Nomi</h3>
+                    <div class="malumot">
+                        <p class="yil">Kino yili</p>
+                        <span class="reyting">Reyting</span>
+                    </div>
+                    <h6 class="janr">Janri</h6>
+                    <button class="delete">O'chirish</button>
+                </div>
+            </template>
+        </div>
+    </div>
+    <script src="./script.js"></script>
+</body>
+
+</html>
